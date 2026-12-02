@@ -1,0 +1,166 @@
+:root {
+    --forest: #192A23;
+    --walnut: #4B392D;
+    --tan: #B39B75;
+    --ivory: #F2EDE3;
+    --charcoal: #222222;
+}
+
+
+/* GLOBAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--ivory);
+    color: var(--charcoal);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* HEADER */
+
+.site-header {
+    background-color: var(--forest);
+    color: var(--ivory);
+    text-align: center;
+    padding: 30px 20px 0;
+}
+
+.branding h1 {
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.branding p {
+    color: var(--tan);
+    font-size: 13px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 25px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.navbar a {
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--tan);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 600px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: var(--ivory);
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h2 {
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background-color: var(--tan);
+    color: var(--forest);
+    padding: 15px 30px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--ivory);
+}
+
+/* MOBILE STYLES */
+
+@media (max-width: 600px) {
+    .branding h1 {
+        font-size: 28px;
+    }
+
+    .branding p {
+        letter-spacing: 3px;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
